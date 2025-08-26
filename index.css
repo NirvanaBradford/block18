@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h1 {
+  text-align: center;
+  padding: 1rem;
+}
+
+h2 {
+  padding-bottom: 1ch;
+}
+
+main {
+  display: grid;
+  gap: 1rem;
+}
+
+section {
+  padding: 0 1rem;
+}
+
+.event {
+  display: grid;
+  list-style: none;
+  gap: 1ch;
+}
+
+.event a {
+  border: 2px solid black;
+  border-radius: 0.25rem;
+  text-decoration: none;
+  color: unset;
+
+  display: block;
+  width: 100%;
+  padding: 1ch;
+}
+
+.event a:hover {
+  background: #fae5f8;
+}
+
+.body {
+  display: grid;
+  gap: 1ch;
+}
+
+@media (width > 600px) {
+  main {
+    grid-template-columns: 1fr 1fr;
+  }
+}
